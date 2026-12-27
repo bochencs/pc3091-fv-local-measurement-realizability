@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Realizability of Local Measurement Instruments in Relativistic Scalar Quantum Field Theory (PC-3091)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+date-released: 2026-12-26
+url: "https://github.com/bochencs/pc3091-fv-local-measurement-realizability"
