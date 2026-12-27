@@ -8,7 +8,7 @@ Take the vacuum real Klein–Gordon net \(\mathcal A\) on Minkowski space with g
 
 Use the represented three-axiom setting of [2, Sections II.B and II.F]. The probe and coupled nets are isotone, microcausal and satisfy time-slice. Use normal spatial tensor products and compatible normal exterior isomorphisms as in [1, (3.1)–(3.2)]. Regions can have several components. The interaction compact \(K\subset O\) can have several components too. A processing region may be any bounded open causally convex region in the out-region \(M\setminus J^-(K)\). It can be chosen entirely at times later than \(K\). The initial probe state is normal and prepared independently of the system. No bound is imposed on the size of the readout region or on the probe's internal entanglement.
 
-**Theorem 1.** Under these assumptions the following are equivalent.
+**Theorem 1.** For represented probe and coupled nets satisfying isotony, microcausality, and the time-slice property (without the Haag property assumed by Fewster and Verch), using an enlarged probe that can have only scalar local algebras in some regions, the following are equivalent (with the characterization of which total channels $\Phi$ are realizable without assuming scheme data remaining open).
 
 1. The entire prescribed instrument is induced by one FV coupling with compact \(K\subset O\) and a POVM in a bounded out-region.
 2. Its sum \(\Phi\) is induced by such a coupling without a readout.
